@@ -1,0 +1,31 @@
+{
+  "mode": "paths",
+  "patterns": [
+    "web/**",
+    "!web/docs/**",
+    "web/docs/screenshot.png"
+  ],
+  "cases": [
+    {
+      "name": "documentation only",
+      "files": [
+        "web/docs/help.md"
+      ],
+      "expect": false
+    },
+    {
+      "name": "required screenshot",
+      "files": [
+        "web/docs/screenshot.png"
+      ],
+      "expect": true
+    },
+    {
+      "name": "active application file",
+      "files": [
+        "web/app.py"
+      ],
+      "expect": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "action-path-probe"
+version = "0.1.0"
+description = "Explain GitHub Actions path filters from local changed files or commits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+action-path-probe = "action_path_probe:main"
+
+[tool.setuptools]
+py-modules = ["action_path_probe"]
